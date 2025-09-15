@@ -1,0 +1,17 @@
+# Data and Model Paths
+data_path: "./data/wizard_of_oz.txt"
+model_save_path: "./model_output/bigram.pth"
+mappings_save_path: "./model_output/mappings.json"
+
+# Model Hyperparameters
+batch_size: 32
+block_size: 128
+vocab_size: null  # This will be set automatically by the training script
+n_embed: 64       # Embedding dimension (example for a more advanced model)
+
+# Training Hyperparameters
+device: "cuda"    # "cuda" if available, otherwise "cpu"
+max_iters: 5000
+eval_interval: 500
+eval_iters: 200
+learning_rate: 3e-4
